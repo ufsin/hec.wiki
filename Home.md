@@ -1,9 +1,10 @@
-Developers can easy use this API by request https://hec.su/api?url=your_long_url URL. This service can handle 3 response methods:
+How to Shorten a URL
 
-    XML
-    JSON
-    Array (serialized)
+Have you ever wanted to share a link, only to find that the URL is longer than an essay? URL Shorteners are services that will create a new short link for you that directs to that long URL. You can then share that link with anyone you want, without having to worry about clogging up your post, email message, or tweet.
 
-Example: https://hec.su/api?url=url&method=array You will get response as serialized array
+Add-ons for:
 
-Limited to 1000 API requests per day
+Google Chrome https://hec.su/addons/chrome.php
+Mozilla Firefox https://hec.su/addons/mozilla.php
+Opera Browser https://hec.su/addons/opera.php
+Safari Browser https://hec.su/addons/safari.php
